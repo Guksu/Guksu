@@ -1,8 +1,8 @@
 <a href="https://guksu.github.io/GuksuJip/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Guksu · 김종민" src="./assets/header-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/guksujip-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/guksujip-banner-light.svg" />
+    <img alt="Guksu · 김종민" src="./assets/guksujip-banner-light.svg" width="100%" />
   </picture>
 </a>
 
