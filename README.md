@@ -1,44 +1,62 @@
-# 김종민
+<a href="https://guksu.github.io/GuksuJip/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Guksu · 김종민 — Product Engineer" src="./assets/header-light.svg" width="100%" />
+  </picture>
+</a>
 
-### [포트폴리오 ↗](https://guksu.github.io/GuksuJip/) · [블로그 ↗](https://guksulog.com)
+**[포트폴리오 (GuksuJip) ↗](https://guksu.github.io/GuksuJip/)** &nbsp;·&nbsp; **[블로그 (guksulog.com) ↗](https://guksulog.com)** &nbsp;·&nbsp; **[Email ↗](mailto:yung3152@gmail.com)**
+<br><sub>배너를 누르면 픽셀 국숫집 포트폴리오로 이동합니다.</sub>
 
-프론트엔드를 중심으로 서비스를 만드는 개발자입니다. 기획과 디자인을 함께 검토하고, 필요한 기술과 구현 범위를 정하며 제품을 만들어 갑니다.
+---
 
-개인 프로젝트에서는 기획부터 화면과 서버, 데이터베이스, 인증·API 연동까지 직접 맡아 앱 두 개를 출시했습니다. 사이드 프로젝트를 이어가며 백엔드 개발 경험도 꾸준히 쌓고 있습니다.
+프론트엔드를 중심으로 4년간 이커머스·예약 서비스·어드민을 만들고 운영했습니다. 최근에는 MAU 15만 명 이커머스의 프론트엔드를 전담하며 기술 선택부터 구조 개선까지 맡았습니다.
 
-작업 과정에서 AI를 적극적으로 사용합니다. 구현과 테스트에 활용하되, 설계와 최종 검토는 직접 맡습니다. AI를 사용하며 반복해서 겪는 문제를 해결하기 위해 작업 규칙과 UI·코드 리뷰를 돕는 플러그인을 꾸준히 만들고, 오픈소스로 공개하고 있습니다.
+운영 중 반복되는 불편은 도구로 풀고, 직접 만들고 싶은 제품은 화면부터 서버·DB까지 설계해 출시합니다. AI는 구현과 테스트 작성에 쓰되, 설계와 검증 기준은 직접 챙깁니다.
 
-## AI로 개발할 때 쓰는 도구
+### 관심 있는 문제
 
-- **[suta](https://github.com/Guksu/suta)**: AI가 만드는 획일적인 UI를 줄이는 스킬입니다. UI 패턴 57종과 접근성 가이드를 제공하고, 수정한 화면을 검사합니다. [데모](https://guksu.github.io/suta/) · [만든 과정](https://guksulog.com/recipes/36)
-- **[gimi](https://github.com/Guksu/gimi)**: 코드를 리뷰하기 전에 변경한 코드의 사용처, PR·이슈의 요구사항, 커밋 이력을 모으는 스킬입니다. [만든 과정](https://guksulog.com/recipes/37)
-- **[guksu-harness](https://github.com/Guksu/guksu-harness)**: AI 에이전트가 프로젝트 규칙을 따르도록 지침, 실행 제한 훅, 설정을 관리합니다. [npm](https://www.npmjs.com/package/guksu-harness)
+- **AI 에이전트 워크플로우와 검증** — 코드를 빠르게 생성하는 것보다 팀 규칙·UI 품질·요구사항 맥락을 지키게 하는 하네스와 검증 자동화
+- **브라우저·웹뷰 밑단 디버깅** — iOS 웹뷰 영상·메모리·캐시처럼 운영 환경에서 드러나는 제약을 원인부터 추적해 푸는 일
+- **0→1 프로덕트 출시** — 기획, UI, 서버·DB, 스토어 심사까지 제품 하나를 실제 사용자 손에 올리는 전 과정
 
-## 브라우저·웹뷰 문제
+---
 
-- **[qa-recorder](https://github.com/Guksu/qa-recorder)**: 오류가 난 화면의 변화와 네트워크·콘솔 기록을 HTML 파일 하나로 공유하는 라이브러리입니다. [데모](https://guksu.github.io/qa-recorder/) · [npm](https://www.npmjs.com/package/qa-recorder)
-- 글: [iOS 웹뷰에서 video 태그를 다루며 겪은 것들](https://guksulog.com/recipes/23) · [배포했는데 왜 이전 버전이 보일까](https://guksulog.com/recipes/28) · [iOS 26 홈 화면 웹앱의 쿠키가 사라졌다](https://guksulog.com/recipes/35)
+### AI 개발 도구
 
-## 모바일 앱
+- [**suta**](https://github.com/Guksu/suta) — AI가 반복 생성하는 획일적인 UI를 줄이는 패턴 58종·접근성 가이드·정적 검사 스킬 · [데모](https://guksu.github.io/suta/) · [글](https://guksulog.com/recipes/36)
+- [**guksu-harness**](https://github.com/Guksu/guksu-harness) — Claude Code·Codex가 팀 규칙을 지키며 일하게 하는 훅·스킬·검증 하네스 · [npm](https://www.npmjs.com/package/guksu-harness)
+- [**gimi**](https://github.com/Guksu/gimi) — diff 밖의 함수 사용처, PR·이슈 요구사항, 커밋 이력까지 모아 검토하는 코드 리뷰 스킬 · [글](https://guksulog.com/recipes/37)
 
-- **데일리디저트**: 디저트 사진을 캐릭터 스티커로 만들어 달력을 꾸미는 iOS 앱입니다. [App Store](https://apps.apple.com/kr/app/id6825203545) · [소개](https://guksu.github.io/GuksuJip/#/menu/daily-dessert)
-- **먹로그**: 함께 다닌 맛집을 기록하는 iOS 앱입니다. [App Store](https://apps.apple.com/kr/app/%EB%A8%B9%EB%A1%9C%EA%B7%B8-muklog/id6782955594) · [소개](https://guksu.github.io/GuksuJip/#/menu/muklog)
+### 웹·웹뷰 & 운영 도구
+
+- [**qa-recorder**](https://github.com/Guksu/qa-recorder) — 재현이 어려운 오류의 화면 변화(rrweb)·네트워크·콘솔 기록을 HTML 하나로 공유 *(사내 어드민 적용)* · [데모](https://guksu.github.io/qa-recorder/) · [npm](https://www.npmjs.com/package/qa-recorder)
+- [**wvkit**](https://github.com/Guksu/wvkit) — 웹뷰에서 일반 UI 라이브러리가 놓치는 스크롤·레이아웃·입력 문제를 다루는 헤드리스 UI 프리미티브
+- **블로그 기록**: [iOS 웹뷰 video 크래시·발열](https://guksulog.com/recipes/23) · [SPA 배포 후 구버전 캐시](https://guksulog.com/recipes/28) · [iOS 26 홈 화면 웹앱 쿠키 유실](https://guksulog.com/recipes/35)
+
+### 출시한 앱 *(App Store ×3)*
+
+- [**먹로그**](https://apps.apple.com/kr/app/%EB%A8%B9%EB%A1%9C%EA%B7%B8-muklog/id6782955594) — 함께 다닌 맛집 기록·AI 추천 iOS 앱 *(화면·서버·DB 설계)* · [소개](https://guksu.github.io/GuksuJip/#/menu/muklog)
+- [**데일리디저트**](https://apps.apple.com/kr/app/id6825203545) — 디저트 사진으로 캐릭터 스티커를 만드는 다이어리 iOS 앱 *(화면·서버·DB 설계)* · [소개](https://guksu.github.io/GuksuJip/#/menu/daily-dessert)
+- [**Been a While**](https://apps.apple.com/kr/app/been-a-while-remember-time/id6816407689) — 가끔 돌아오는 집안일의 마지막 완료 시점과 알림을 관리하는 iPhone 앱 · [소개](https://guksu.github.io/beenawhile-site/)
 
 <details>
 <summary>그 밖에 만든 것</summary>
 
-- [글빨](https://github.com/Guksu/geulppal): Claude가 쓴 한국어의 번역투와 어색한 문장을 다듬는 스킬
-- [tokkaebi](https://github.com/Guksu/tokkaebi): 로컬 기록으로 Claude Code의 토큰 사용량과 비용을 집계하는 CLI
-- [FoldLab](https://github.com/Guksu/FoldLab): 폴더블 기기의 접힘·펼침·분할 상태를 재현하고 레이아웃을 검사하는 디버거
-- [NoodleLens](https://github.com/Guksu/NoodleLens): 웹페이지 요소의 스타일·레이아웃 정보를 모아 LLM에게 묻는 Chrome 확장 프로그램
-- [builbook](https://builbook.vercel.app): 회차별 원고와 인물·설정을 관리하는 웹소설 에디터
-- [video-encoder](https://github.com/Guksu/video-encoder): 서버에 올리지 않고 브라우저에서 영상을 압축하는 웹 앱
-- [Been a While](https://guksu.github.io/beenawhile-site/): 가끔 돌아오는 집안일을 마지막으로 언제 했는지 보여 주는 iPhone 앱
+- [**tokkaebi**](https://github.com/Guksu/tokkaebi) — 로컬 기록으로 Claude Code 토큰 사용량과 비용을 집계하는 CLI · [npm](https://www.npmjs.com/package/tokkaebi)
+- [**글빨**](https://github.com/Guksu/geulppal) — Claude가 쓴 한국어 문장의 번역투와 어색한 표현을 다듬는 스킬
+- [**FoldLab**](https://github.com/Guksu/FoldLab) — 폴더블 기기의 접힘·펼침·분할 상태별 레이아웃을 검사하는 디버거
+- [**NoodleLens**](https://github.com/Guksu/NoodleLens) — 웹페이지 요소의 스타일·레이아웃 정보를 모아 AI에게 묻는 Chrome 확장 프로그램
+- [**video-encoder**](https://github.com/Guksu/video-encoder) — 서버 업로드 없이 브라우저에서 영상을 압축하는 웹 앱
+- [**builbook**](https://builbook.vercel.app) — 회차별 원고와 인물·설정을 함께 관리하는 웹소설 에디터
 
 </details>
 
-## 기술
+---
 
-- **주로 쓰는 것:** TypeScript · React · Next.js · Tailwind CSS · TanStack Query
-- **테스트·UI 검수:** Vitest · Playwright · Storybook
-- **앱·서버:** React Native(Expo) · Node.js · NestJS · PostgreSQL(Supabase) · AWS EC2
+### Stack
+
+- **Frontend** — TypeScript · React · Next.js · Tailwind CSS · TanStack Query
+- **Backend & App** — Node.js · NestJS · PostgreSQL · Supabase · React Native (Expo)
+- **Infra & Quality** — AWS (EC2, S3, CloudFront) · GitHub Actions · GitLab CI · Vitest · Playwright · Sentry
